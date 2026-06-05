@@ -1,0 +1,778 @@
+symptom_text,risk_tier
+enaku rendu naala nenju vali romba bayama iruku,ER_NOW
+en payyanuku sudden-ah moochu thinaral udane hospital ponum,ER_NOW
+enga appaku nethu rathiri irundhu adhiga raththam varudhu thangave mudiyala,ER_NOW
+en veetukarku inniku kaalaila irundhu mayakkam vandhuruchu seekiram help venum,ER_NOW
+en pondatiku oru vaarama pechu varala bayangaram-ah iruku,ER_NOW
+oru pappa-ku ippo dhaan kai kaal vilangala romba bayama iruku,ER_NOW
+enaku moonu naala romba moochu vaangudhu udane hospital ponum,ER_NOW
+en payyanuku sathinu vayila raththam kakkudhu thangave mudiyala,ER_NOW
+enga ammaku sudden-ah nenju vali seekiram help venum,ER_NOW
+en veetukarku rendu naala moochu thinaral bayangaram-ah iruku,ER_NOW
+en pondatiku nethu rathiri irundhu adhiga raththam varudhu romba bayama iruku,ER_NOW
+oru pappa-ku inniku kaalaila irundhu mayakkam vandhuruchu udane hospital ponum,ER_NOW
+enaku oru vaarama pechu varala thangave mudiyala,ER_NOW
+en payyanuku ippo dhaan kai kaal vilangala seekiram help venum,ER_NOW
+enga appaku moonu naala romba moochu vaangudhu bayangaram-ah iruku,ER_NOW
+en veetukarku sathinu vayi-la raththam kakkudhu romba bayama iruku,ER_NOW
+en pondatiku sudden-ah nenju vali udane hospital ponum,ER_NOW
+oru pappa-ku rendu naala moochu thinaral thangave mudiyala,ER_NOW
+enaku nethu rathiri irundhu adhiga raththam varudhu seekiram help venum,ER_NOW
+en payyanuku inniku kaalaila irundhu mayakkam vandhuruchu bayangaram-ah iruku,ER_NOW
+enga ammaku oru vaarama pechu varala romba bayama iruku,ER_NOW
+en veetukarku ippo dhaan kai kaal vilangala udane hospital ponum,ER_NOW
+en pondatiku moonu naala romba moochu vaangudhu thangave mudiyala,ER_NOW
+oru pappa-ku sathinu vayi-la raththam kakkudhu seekiram help venum,ER_NOW
+enaku sudden-ah nenju vali bayangaram-ah iruku,ER_NOW
+enaku rendu naala koduvaana kaichal iruku,CLINIC_24H
+en payyanuku nethu rathiri irundhu thodarndhu vaandhi vandhuruku,CLINIC_24H
+enga appaku inniku kaalaila irundhu vayitru pokku nirkave illa,CLINIC_24H
+en veetukarku oru vaarama kaal veekam doctor-ah pakkanum,CLINIC_24H
+en pondatiku ippo dhaan kaadhil vali konjam bayama iruku,CLINIC_24H
+oru pappa-ku moonu naala kan sivappu iruku,CLINIC_24H
+enaku sathinu urine-la raththam vandhuruku,CLINIC_24H
+en payyanuku sudden-ah adhiga thala vali nirkave illa,CLINIC_24H
+enga ammaku rendu naala koduvaana kaichal doctor-ah pakkanum,CLINIC_24H
+en veetukarku nethu rathiri irundhu thodarndhu vaandhi konjam bayama iruku,CLINIC_24H
+en pondatiku inniku kaalaila irundhu vayitru pokku iruku,CLINIC_24H
+oru pappa-ku oru vaarama kaal veekam vandhuruku,CLINIC_24H
+enaku ippo dhaan kaadhil vali nirkave illa,CLINIC_24H
+en payyanuku moonu naala kan sivappu doctor-ah pakkanum,CLINIC_24H
+enga appaku sathinu urine-la raththam konjam bayama iruku,CLINIC_24H
+en veetukarku sudden-ah adhiga thala vali iruku,CLINIC_24H
+en pondatiku rendu naala koduvaana kaichal vandhuruku,CLINIC_24H
+oru pappa-ku nethu rathiri irundhu thodarndhu vaandhi nirkave illa,CLINIC_24H
+enaku inniku kaalaila irundhu vayitru pokku doctor-ah pakkanum,CLINIC_24H
+en payyanuku oru vaarama kaal veekam konjam bayama iruku,CLINIC_24H
+enga ammaku ippo dhaan kaadhil vali iruku,CLINIC_24H
+en veetukarku moonu naala kan sivappu vandhuruku,CLINIC_24H
+en pondatiku sathinu urine-la raththam nirkave illa,CLINIC_24H
+oru pappa-ku sudden-ah adhiga thala vali doctor-ah pakkanum,CLINIC_24H
+enaku rendu naala koduvaana kaichal konjam bayama iruku,CLINIC_24H
+enaku rendu naala saadharana salli konjam iruku,HOME_CARE
+en payyanuku nethu rathiri irundhu irumal paravaala,HOME_CARE
+enga appaku inniku kaalaila irundhu thala vali veetula marundhu saptu pakalam,HOME_CARE
+en veetukarku oru vaarama udal vali saadharana dhaan,HOME_CARE
+en pondatiku ippo dhaan chinna adi iruku,HOME_CARE
+oru pappa-ku moonu naala thondai vali konjam iruku,HOME_CARE
+enaku sathinu dhagam-ah iruku paravaala,HOME_CARE
+en payyanuku sudden-ah pasikala veetula marundhu saptu pakalam,HOME_CARE
+enga ammaku rendu naala saadharana salli saadharana dhaan,HOME_CARE
+en veetukarku nethu rathiri irundhu irumal iruku,HOME_CARE
+en pondatiku inniku kaalaila irundhu thala vali konjam iruku,HOME_CARE
+oru pappa-ku oru vaarama udal vali paravaala,HOME_CARE
+enaku ippo dhaan chinna adi veetula marundhu saptu pakalam,HOME_CARE
+en payyanuku moonu naala thondai vali saadharana dhaan,HOME_CARE
+enga appaku sathinu dhagam-ah iruku iruku,HOME_CARE
+en veetukarku sudden-ah pasikala konjam iruku,HOME_CARE
+en pondatiku rendu naala saadharana salli paravaala,HOME_CARE
+oru pappa-ku nethu rathiri irundhu irumal veetula marundhu saptu pakalam,HOME_CARE
+enaku inniku kaalaila irundhu thala vali saadharana dhaan,HOME_CARE
+en payyanuku oru vaarama udal vali iruku,HOME_CARE
+enga ammaku ippo dhaan chinna adi konjam iruku,HOME_CARE
+en veetukarku moonu naala thondai vali paravaala,HOME_CARE
+en pondatiku sathinu dhagam-ah iruku veetula marundhu saptu pakalam,HOME_CARE
+oru pappa-ku sudden-ah pasikala saadharana dhaan,HOME_CARE
+enaku rendu naala saadharana salli iruku,HOME_CARE
+enaku rendu naala thaduppu oosi eppo varanum?,CALL_ASHA
+en payyanuku nethu rathiri irundhu sathu maathirai venum,CALL_ASHA
+enga appaku inniku kaalaila irundhu BP checkup kekkannum,CALL_ASHA
+en veetukarku oru vaarama sugar checkup mudinjuruchu,CALL_ASHA
+en pondatiku ippo dhaan marundhu vara solli irundhanga,CALL_ASHA
+oru pappa-ku moonu naala garbhini parichodhanai eppo varanum?,CALL_ASHA
+enaku sathinu weight pakkanum venum,CALL_ASHA
+en payyanuku sudden-ah pari sodhanai kekkannum,CALL_ASHA
+enga ammaku rendu naala thaduppu oosi mudinjuruchu,CALL_ASHA
+en veetukarku nethu rathiri irundhu sathu maathirai vara solli irundhanga,CALL_ASHA
+en pondatiku inniku kaalaila irundhu BP checkup eppo varanum?,CALL_ASHA
+oru pappa-ku oru vaarama sugar checkup venum,CALL_ASHA
+enaku ippo dhaan marundhu kekkannum,CALL_ASHA
+en payyanuku moonu naala garbhini parichodhanai mudinjuruchu,CALL_ASHA
+enga appaku sathinu weight pakkanum vara solli irundhanga,CALL_ASHA
+en veetukarku sudden-ah pari sodhanai eppo varanum?,CALL_ASHA
+en pondatiku rendu naala thaduppu oosi venum,CALL_ASHA
+oru pappa-ku nethu rathiri irundhu sathu maathirai kekkannum,CALL_ASHA
+enaku inniku kaalaila irundhu BP checkup mudinjuruchu,CALL_ASHA
+en payyanuku oru vaarama sugar checkup vara solli irundhanga,CALL_ASHA
+enga ammaku ippo dhaan marundhu eppo varanum?,CALL_ASHA
+en veetukarku moonu naala garbhini parichodhanai venum,CALL_ASHA
+en pondatiku sathinu weight pakkanum kekkannum,CALL_ASHA
+oru pappa-ku sudden-ah pari sodhanai mudinjuruchu,CALL_ASHA
+enaku rendu naala thaduppu oosi vara solli irundhanga,CALL_ASHA
+enaku romba severe chest pain varuthu moochu vidave kashtama iruku,ER_NOW
+thidirnu thala suthuthu kai kaal nadunguthu stroke pola iruku,ER_NOW
+pregnancy la bleeding romba varuthu vettai pola,ER_NOW
+snake bite aachu kaal pusu pusu nu viruthu moochu kashtam,ER_NOW
+kuzhandhai unconsious aairuchu kaichal um varuthu,ER_NOW
+romba severe dehydration iruku thanni kooda kudi mudiyala,ER_NOW
+nenju vali romba adhigam iruku kaiyil vali spread aaguthu,ER_NOW
+pregnancy 8th month la vettai vara aarambichuthu,ER_NOW
+kuzhandhai moochu vidave kashtama iruku chest tight aaguthu,ER_NOW
+thala vali vanthu right side fulla paralyzed pola feel aaguthu,ER_NOW
+enaku fever moonu naala iruku romba high fever,CLINIC_24H
+vayitru pokku nalaiku la irundhu persistent a iruku,CLINIC_24H
+kannu red aagi pus pus varuthu eye infection pola,CLINIC_24H
+joint pain romba iruku kai kaal ellam valikuthu,CLINIC_24H
+kuzhandhaiku vomiting vanthu irukku rendu naala,CLINIC_24H
+throat vali um fever um iruku swallowing kashtam,CLINIC_24H
+kaal la swelling vanthu valikuthu nadaka mudiyala,CLINIC_24H
+body fulla rashes vanthuruku fever um kooda,CLINIC_24H
+pregnancy la back pain romba adhigama iruku,CLINIC_24H
+elderly amma ku diarrhea vanthu weakness,CLINIC_24H
+enaku mild cold um thala vali um thaan iruku,HOME_CARE
+body pain konjam iruku vela seiya mudiyala,HOME_CARE
+mild fever vanthu poitu varuthu rest edutha seri aagum,HOME_CARE
+thala vali vanthuchu tablet saaptu paathen,HOME_CARE
+kuzhandhai konjam cough panraan mild a thaan,HOME_CARE
+vayitru konjam loose a iruku but dehydration illa,HOME_CARE
+kaichal konjam iruku aana romba illa,HOME_CARE
+throat irritation um mild cough um,HOME_CARE
+joint pain vanthuchu but daily vela pannalam,HOME_CARE
+en baby ku konjam cold vanthuruku,HOME_CARE
+pregnancy related doubt enaku diet enna venum,CALL_ASHA
+ASHA akka en baby vaccine eppadi schedule,CALL_ASHA
+en amma ku medicine eppadi kodukrathu doubt iruku,CALL_ASHA
+pregnancy la enna saapda koodathu guidance venum,CALL_ASHA
+newborn baby ku bath eppadi kodukrathu,CALL_ASHA
+follow up la en report enna aachu nu theriyala,CALL_ASHA
+nutrition doubt iruku en kuzhandhaiku enna saapda venum,CALL_ASHA
+tablet eppadi eduthukrathu timing enna,CALL_ASHA
+en pregnancy la normal a irukka enna pananum,CALL_ASHA
+enaku rendu naala kaichal iruku romba adhigama,ER_NOW
+moochu kashtam romba varuthu chest heavy a iruku,ER_NOW
+thidirnu kaiyum kaalum thadithu vizha poren,ER_NOW
+pregnancy la severe stomach pain um bleeding um,ER_NOW
+kuzhandhai unconscious pola irukaan fever high,ER_NOW
+snake bite aachu kaal fulla viruthu,ER_NOW
+romba bleeding vanthuruku accident la,ER_NOW
+thala suthi vomiting um vanthuruku serious a,ER_NOW
+en amma stroke pola irukanga face side vazhiyuthu,ER_NOW
+vayitru vali romba vanthu vomiting 5 times,CLINIC_24H
+fever 4 naala iruku tablet eduthum pogala,CLINIC_24H
+kannu fulla red aagi pus varuthu,CLINIC_24H
+kaal swelling vanthu nadaka mudiyala,CLINIC_24H
+loose motion vanthu weakness feel aaguthu,CLINIC_24H
+kuzhandhaiku fever um cough um irukku,CLINIC_24H
+throat fulla valikuthu swallowing mudiyala,CLINIC_24H
+pregnancy la leg swelling um headache um,CLINIC_24H
+elderly person ku chest discomfort iruku,CLINIC_24H
+konjam thala vali vanthuruku rest eduthen,HOME_CARE
+mild fever iruku aana vela pannalam,HOME_CARE
+body la konjam pain iruku,HOME_CARE
+cold vanthuruku sneezing mattum,HOME_CARE
+kuzhandhai konjam cough panraan,HOME_CARE
+vayitru konjam upset a iruku,HOME_CARE
+hand la minor cut aachu,HOME_CARE
+mild headache um body ache um,HOME_CARE
+en baby ku konjam loose motion,HOME_CARE
+en pregnancy la enna exercise panalam,CALL_ASHA
+baby ku vaccination eppadi important nu sollu,CALL_ASHA
+en amma ku old age la enna care pananum,CALL_ASHA
+medicine side effect enna aagum nu theriyala,CALL_ASHA
+pregnancy doubt iruku bleeding illa aana pain iruku,CALL_ASHA
+newborn baby sleeping problem,CALL_ASHA
+nutrition enna saapda venum pregnancy la,CALL_ASHA
+follow up appointment eppadi book panrathu,CALL_ASHA
+enaku breathing difficulty romba iruku,ER_NOW
+chest pain vanthu left side fulla spread aaguthu,ER_NOW
+kuzhandhai high fever la seizure vanthuchu,ER_NOW
+pregnancy la water bag burst aairuchu,ER_NOW
+severe dehydration vanthu oru naal la thanni kudi illa,ER_NOW
+snake bite kaal la mark um swelling um,ER_NOW
+unconscious aagi hospital la irundhen,ER_NOW
+thala heavy a iruku vision blur aaguthu,ER_NOW
+fever 3 days aagi vomiting vanthuruku,CLINIC_24H
+diarrhea vanthu stomach cramps iruku,CLINIC_24H
+eye irritation um redness um,CLINIC_24H
+joint pain romba adhigam aagi,CLINIC_24H
+persistent cough iruku 1 week,CLINIC_24H
+throat infection pola iruku,CLINIC_24H
+pregnancy la back pain severe aaguthu,CLINIC_24H
+elderly ku fever um weakness um,CLINIC_24H
+konjam cold vanthuruku,HOME_CARE
+mild thala vali,HOME_CARE
+body pain mattum konjam,HOME_CARE
+kaichal illa aana konjam tired,HOME_CARE
+kuzhandhai mild cough,HOME_CARE
+vayitru konjam valikuthu,HOME_CARE
+hand joint konjam stiff,HOME_CARE
+mild fever 99 degree,HOME_CARE
+ASHA akka en baby ku weight eppadi correct a irukuma,CALL_ASHA
+pregnancy vitamins eppadi eduthukrathu,CALL_ASHA
+elderly care la enna special food,CALL_ASHA
+medicine doubt iruku dosage enna,CALL_ASHA
+newborn ku rash vanthuruku enna pananum,CALL_ASHA
+vaccination next date enna,CALL_ASHA
+nutrition doubt pregnancy diet,CALL_ASHA
+follow up la report enna nu theriyala,CALL_ASHA
+moochu vidave romba kashtam varuthu,ER_NOW
+severe chest tightness iruku,ER_NOW
+pregnancy la bleeding heavy a iruku,ER_NOW
+kuzhandhai unconscious pola fever la,ER_NOW
+snake bite full body reaction,ER_NOW
+romba severe headache um vomiting um,ER_NOW
+thidirnu paralysis pola iruku,ER_NOW
+dehydration severe aagi hospital,ER_NOW
+fever 5 days aagi weak aairuchu,CLINIC_24H
+vomiting persistent a 1 week,CLINIC_24H
+eye infection pus varuthu,CLINIC_24H
+swelling kaal la painful,CLINIC_24H
+diarrhea significant a iruku,CLINIC_24H
+joint pain worsening aaguthu,CLINIC_24H
+pregnancy complaints stomach pain,CLINIC_24H
+child fever 3 days,CLINIC_24H
+mild cold thaan,HOME_CARE
+konjam headache,HOME_CARE
+body la mild pain,HOME_CARE
+light fever,HOME_CARE
+cough mild a iruku,HOME_CARE
+vayitru loose konjam,HOME_CARE
+elderly ku minor complaints,HOME_CARE
+pregnancy doubt venum,CALL_ASHA
+baby care guidance,CALL_ASHA
+nutrition concerns,CALL_ASHA
+vaccine schedule,CALL_ASHA
+medication clarification,CALL_ASHA
+follow up enna,CALL_ASHA
+en pregnancy safe a irukka,CALL_ASHA
+en baby health doubt,CALL_ASHA
+enaku romba moochu kashtam sudden a vanthuchu,ER_NOW
+chest pain vanthu kaiyil vali,ER_NOW
+pregnancy danger sign bleeding,ER_NOW
+kuzhandhai high fever seizure,ER_NOW
+snake bite symptoms swelling,ER_NOW
+unconscious aairen thidirnu,ER_NOW
+severe dehydration vomiting,ER_NOW
+stroke symptoms face drop,ER_NOW
+kaichal moonu naala irukku,CLINIC_24H
+vayitru poku persistent,CLINIC_24H
+eye la infection,CLINIC_24H
+joint vali adhigam,CLINIC_24H
+vomiting vanthu irukku,CLINIC_24H
+throat vali,CLINIC_24H
+pregnancy back pain,CLINIC_24H
+elderly diarrhea,CLINIC_24H
+mild thala vali,HOME_CARE
+konjam cold,HOME_CARE
+body pain mild,HOME_CARE
+light fever,HOME_CARE
+baby mild cough,HOME_CARE
+vayitru upset,HOME_CARE
+minor injury,HOME_CARE
+pregnancy guidance venum,CALL_ASHA
+ASHA baby vaccine,CALL_ASHA
+nutrition doubt,CALL_ASHA
+medicine eppadi,CALL_ASHA
+newborn care,CALL_ASHA
+follow up concern,CALL_ASHA
+en pregnancy enna pananum,CALL_ASHA
+en amma old age care,CALL_ASHA
+"nenju vali romba adhigama iruku, kai mela vali pora mathiri iruku",ER_NOW
+"moochu vidave kashtama iruku, night la thongave mudila",ER_NOW
+"enaku sudden ah head spinning, floor la vilundhuten",ER_NOW
+"3 days ah vomiting and loose motion, ippo sapida mudila, weakness romba",ER_NOW
+"8 months pregnant, bleeding padthu iruku, pain illa",ER_NOW
+"snake bite, kaal la rendu kuthu, ippo kannu rendum mazhuthu mathiri theriyuthu",ER_NOW
+"half face sagging, oru kai mela power illa",ER_NOW
+"accident la thalaila adichukiten, blood vandhuchu, vomiting 2 times",ER_NOW
+"fever 104F, konjam vayathu koda thalluruthu, theriyama pesuraru",ER_NOW
+"heavy bleeding periods, ippothan pad of cloth full ah aayiduchu 1 hour la",ER_NOW
+"nenju thadukku mathiri iruku, moolochu romba fast ah varuthu",ER_NOW
+"kai cut, blood nikkavey ila, artery cut irukalam",ER_NOW
+"2 year old child, fits vandhuchu, kannu mela suthiruchu, vayiru moolai illa",ER_NOW
+"sappa sapdu poison sapidichiten, vamthanam adhigam, burning mouth",ER_NOW
+"breathing difficulty, lips blue colour aayiduchu",ER_NOW
+"nenju vali, bayam ah iruku, veliya pora kuda mudila",ER_NOW
+"moochu eduka mudila, asthama iruku, inhaler work agala",ER_NOW
+"7 months pregnant, severe abdominal pain, baby movement illa",ER_NOW
+"dog bite, naai kadi, romba deep wound, blood nikkala",ER_NOW
+"sudden ah thalaila oru blast mathiri vali, ippo neck oosi iruku",ER_NOW
+"chest la pressure, kayila vali, nausea",ER_NOW
+"drowning near miss, ippo moochu seriya illa, coughing",ER_NOW
+"severe allergic reaction, mookku adichukittu, face swelling, tongue swelling",ER_NOW
+"65 years old, left side body work agala, mouth sagging",ER_NOW
+"2 year old, fever 3 days, ippo kannu red, ittu red, vayila wound",ER_NOW
+"snake bite, blood thuppi varuthu",ER_NOW
+"suicide attempt, medicine overdose, sleepy agitu iruku",ER_NOW
+"chest injury accident, moochu kashtam, blue colour",ER_NOW
+"pregnant lady fits vandhuchu, 9 months",ER_NOW
+"severe dehydration child, kannu thalaikkuthey, thooi illa 8 hours",ER_NOW
+"nenju vali, viera sweata agithu, sick feel",ER_NOW
+"breathing sound whistling, moochuku moochu kekuthu",ER_NOW
+"head injury, nose la blood, clear liquid",ER_NOW
+"severe burn, kai elam polandhu pochu, skin black",ER_NOW
+"woodcutter, axe accident, kai cut full, bone visible",ER_NOW
+"high fever 105, theriyama pesuthu, hallucination",ER_NOW
+"poison mushroom sapten, vomiting, diarrhea, liver pain",ER_NOW
+"3 year old, candle flame burn, face and chest",ER_NOW
+"unconscious, kannu thiranthu paakala, respond aagala",ER_NOW
+"severe asthma attack, inhaler use panni um no relief",ER_NOW
+"chest pain like elephant sitting, spreading to jaw",ER_NOW
+"blood vomit, black colour, stomach bleeding",ER_NOW
+"severe diarrhea 20 times, blood kooda varuthu",ER_NOW
+"6 months pregnant, no baby movement 2 days",ER_NOW
+"malaria fever, cold shivering, temperature 104, confusion",ER_NOW
+"snake bite, bleeding gums, urine red",ER_NOW
+"electric shock, hand burn, heart beat irregular",ER_NOW
+"drowning child, pulled from water, coughing pink froth",ER_NOW
+"severe abdominal pain, vomiting, no stool 3 days, distended",ER_NOW
+"hives all over body, breathing heavy after eating peanut",ER_NOW
+"stab injury, abdomen, bleeding",ER_NOW
+"newborn 2 weeks, not feeding, lethargic, yellow",ER_NOW
+"elderly fall, hip pain, can't stand, foot rotated",ER_NOW
+"fever 5 days, cough, body pain, but no breathing difficulty",CLINIC_24H
+"vayitru poku 4 naala varuthu, 6-7 times, water colour",CLINIC_24H
+"kannu sela, konjam itching, discharge white",CLINIC_24H
+"ear pain, choodu iruku, hearing less",CLINIC_24H
+"sore throat, swallowing painful, fever",CLINIC_24H
+"persistent vomiting 1 day, cannot keep water down",CLINIC_24H
+"wound la pus, swelling, redness, fever",CLINIC_24H
+"headache 3 days, fever, light sensitivity",CLINIC_24H
+"cough 2 weeks, green sputum, fever at night",CLINIC_24H
+"painful urination, burning, frequency",CLINIC_24H
+"child fever 4 days, normal playing, no danger signs",CLINIC_24H
+"joint pain swelling both knees, morning stiffness",CLINIC_24H
+"mild right lower quadrant pain, nausea, low grade fever",CLINIC_24H
+"vomiting after eating 2 days, no diarrhoea",CLINIC_24H
+"headache one week, not severe, tension type",CLINIC_24H
+"tooth pain, swollen cheek",CLINIC_24H
+"diarrhea with mucus, 3 days, mild dehydration",CLINIC_24H
+"fever with rash all over body, not itchy",CLINIC_24H
+"eye redness, pain, photophobia",CLINIC_24H
+"ear discharge, foul smell, pain",CLINIC_24H
+"cough with wheeze, no breathlessness",CLINIC_24H
+"leg swelling from injury, bruising, can walk",CLINIC_24H
+"fever 2 days, chills, headache",CLINIC_24H
+"skin itching, hives, no breathing issue",CLINIC_24H
+burning stomach pain after eating,CLINIC_24H
+"constipation 5 days, bloating",CLINIC_24H
+"menstrual cramps severe, but no heavy bleeding",CLINIC_24H
+"back pain after lifting, radiating to leg",CLINIC_24H
+"child ear pulling, fever, crying",CLINIC_24H
+"throat white patches, fever",CLINIC_24H
+"red eye with swelling, no vision change",CLINIC_24H
+"non-healing ulcer leg, diabetes",CLINIC_24H
+"cough with blood streaked sputum, 1 week",CLINIC_24H
+"fever and joint pain, no rash",CLINIC_24H
+"headache, eye pain, nausea",CLINIC_24H
+"lip sore, blisters",CLINIC_24H
+"child vomiting 2 times, no diarrhea, playing",CLINIC_24H
+"breast pain and lump, fever",CLINIC_24H
+"scorpion sting, local pain, no systemic symptoms",CLINIC_24H
+"dog bite, superficial scratch, not bleeding",CLINIC_24H
+"burn small area, blisters, no infection",CLINIC_24H
+"fall, wrist pain, swelling, can move fingers",CLINIC_24H
+"fever with cough, difficulty sleeping but no respiratory distress",CLINIC_24H
+"eye foreign body sensation, watering",CLINIC_24H
+tooth extraction bleeding moderate,CLINIC_24H
+"ear wax blockage, hearing loss",CLINIC_24H
+"mild dehydration in elderly, still drinking",CLINIC_24H
+"rash in diaper area, red",CLINIC_24H
+"child loose motion 2 days, playful, drinking well",CLINIC_24H
+"fever with sore throat, no pus",CLINIC_24H
+"mookku adikuthu, thummal, konjam thalavali",HOME_CARE
+"body pain after work, no fever",HOME_CARE
+"mild headache, rest la correct aagum",HOME_CARE
+"cough 2 days, dry cough, no fever",HOME_CARE
+"kaal vali, night la, oru muscle pull",HOME_CARE
+"heat rash, itching",HOME_CARE
+"mild diarrhoea 2 times, no dehydration",HOME_CARE
+"tiredness, sleep not enough",HOME_CARE
+"small cut finger, bleeding stopped",HOME_CARE
+"mild fever 99F, 1 day, no other symptoms",HOME_CARE
+stomach pain after eating spicy food,HOME_CARE
+"mild joint pain, old age",HOME_CARE
+"ear itching, no discharge",HOME_CARE
+"eye tiredness, computer work",HOME_CARE
+"sneezing, runny nose, no fever",HOME_CARE
+"minor burn from cooking, red skin no blister",HOME_CARE
+"leg swelling evening, no pain",HOME_CARE
+hiccups 10 minutes,HOME_CARE
+mild dizziness after standing up,HOME_CARE
+"tongue ulcer, painful",HOME_CARE
+"cracked lips, dry",HOME_CARE
+"mild nausea, no vomiting",HOME_CARE
+"cold sore on lip, minor",HOME_CARE
+"hair fall, 2 weeks",HOME_CARE
+mild ear pain after swimming,HOME_CARE
+mild headache after sun exposure,HOME_CARE
+mild cough at night only,HOME_CARE
+"muscle stiffness neck, morning",HOME_CARE
+mild backache after lifting,HOME_CARE
+small pimple on eyelid,HOME_CARE
+mild foot pain after walking,HOME_CARE
+"mild indigestion, burping",HOME_CARE
+mild allergy rash on arm,HOME_CARE
+mild fatigue after fever recovery,HOME_CARE
+"mild constipation 2 days, no pain",HOME_CARE
+"mild menstrual pain, manageable",HOME_CARE
+mild itching in groin,HOME_CARE
+mild dandruff,HOME_CARE
+"mild nail infection, white spots",HOME_CARE
+mild ear fullness after flight,HOME_CARE
+mild tooth sensitivity to cold,HOME_CARE
+mild eye twitching,HOME_CARE
+mild bruise from bump,HOME_CARE
+"mild sore throat 1 day, no fever",HOME_CARE
+mild appetite loss 1 day,HOME_CARE
+"mild sleep difficulty, stress",HOME_CARE
+mild gas bloating,HOME_CARE
+mild leg cramp after exercise,HOME_CARE
+mild hand tremor when tired,HOME_CARE
+"mild forgetfulness, age related",HOME_CARE
+"enaku 6 months pregnant, iron tablet morning la sapidalama?",CALL_ASHA
+"my baby 2 months, vaccine ethula next?",CALL_ASHA
+1 year old baby ku enna sapidu kudukalam?,CALL_ASHA
+"enaku 8th month, konjam spotting varuthu, pain illa, ok va?",CALL_ASHA
+2 year old child ku fever ku paracetamol dosage?,CALL_ASHA
+"newborn baby jaundice, home la enna pannanum?",CALL_ASHA
+"breastfeeding baby stools loose, normal ah?",CALL_ASHA
+"my mother diabetes, insulin dosage confusion",CALL_ASHA
+"5 months pregnant, calf pain, swelling?",CALL_ASHA
+"child vomiting after rotavirus vaccine, ok ah?",CALL_ASHA
+"family planning, injection 3 months ah?",CALL_ASHA
+"baby weight gain kammiya iruku, enna pannanum?",CALL_ASHA
+"pregnant, vomiting romba, but able to keep some food",CALL_ASHA
+"my father BP high, missed tablet",CALL_ASHA
+"baby movement less than yesterday, but still moving",CALL_ASHA
+"newborn cord care, vethu pochu, konjam blood?",CALL_ASHA
+"3 month old, cold cough, home remedy?",CALL_ASHA
+"pregnancy la konja naal spotting, scan normal?",CALL_ASHA
+"typhoid fever after treatment, still weakness",CALL_ASHA
+4 year old child ku tooth brushing tips,CALL_ASHA
+"pregnant woman leg cramps, calcium tablets kudukanuma?",CALL_ASHA
+"newborn feeding, engorged breast",CALL_ASHA
+"10 year old, height kurangana, nutrition?",CALL_ASHA
+"my mother memory loss, forgets pills",CALL_ASHA
+"8 months pregnant, back pain, positions",CALL_ASHA
+"baby thrush mouth, enna podanum?",CALL_ASHA
+"husband drinking alcohol, need family counseling?",CALL_ASHA
+"2 year old not speaking much, normal?",CALL_ASHA
+"my TB treatment, missed 2 days",CALL_ASHA
+"pregnant, BP check panikira?",CALL_ASHA
+child rash after measles vaccine,CALL_ASHA
+"breastfeeding mother, nipple pain",CALL_ASHA
+"old age, bed sore prevention",CALL_ASHA
+"6 month old, solid food start pannalama?",CALL_ASHA
+"pregnancy la aunty say don't eat papaya, true?",CALL_ASHA
+"my periods irregular, 45 days gap",CALL_ASHA
+"child head lice, treatment",CALL_ASHA
+diabetes patient foot care,CALL_ASHA
+"pregnant, covid vaccine eduthukalama?",CALL_ASHA
+"newborn eye discharge, clean panren",CALL_ASHA
+"14 year old girl, stomach pain during periods",CALL_ASHA
+"my mother arthritis, knee pain home exercise",CALL_ASHA
+baby not sleeping at night,CALL_ASHA
+"3 year old, picky eater, weight loss?",CALL_ASHA
+"pregnancy la teeth problem, dental visit safe?",CALL_ASHA
+"family history of heart disease, prevention?",CALL_ASHA
+"my son asthma, inhaler technique check",CALL_ASHA
+"9 months pregnant, labor signs?",CALL_ASHA
+newborn hiccups often,CALL_ASHA
+"my father depression, not eating",CALL_ASHA
+en nenju romba valikuthu moochu vidave kashtama iruku,ER_NOW
+thidukku thidukku nu moochu varuthu oru naal aachu,ER_NOW
+enakku paampu kadichiduchu kaal romba veenguthu,ER_NOW
+rendu naal aachu en ponnu unconscious aana maari irukku,ER_NOW
+pregnancy la 8 month bleeding varuthu,ER_NOW
+romba thakarthu vomiting varuthu dehydration maari irukku,ER_NOW
+thala suthuthu kai kaal numb aaguthu stroke maari irukku,ER_NOW
+en molaiku romba vali moochu kashtam,ER_NOW
+snake bite aachu kaal black aaguthu,ER_NOW
+heavy bleeding after delivery,ER_NOW
+en baby sudden a unconscious aana maari paduthurukku,ER_NOW
+chest pain varuthu kai left side valikuthu,ER_NOW
+moochu vidave mudiyala romba kashtam,ER_NOW
+enakku severe dehydration vomiting continuous,ER_NOW
+pregnant lady ku sudden bleeding,ER_NOW
+thala vali vanthu vizhundhen,ER_NOW
+en husband unconscious aanaaru,ER_NOW
+romba raththam varuthu wound la irundhu,ER_NOW
+kaal odachiduchu romba veengi valikuthu,ER_NOW
+asthama attack vanthu moochu kashtam,ER_NOW
+en ponnu fever la seizure vanthuchu,ER_NOW
+heart attack maari nenju vali,ER_NOW
+romba high fever la paduthu irukken,ER_NOW
+pregnancy la stomach pain romba,ER_NOW
+paampu kadichu full body shiver,ER_NOW
+en baby moochu kashtama irukku,ER_NOW
+severe chest pain with sweating,ER_NOW
+thidrenu thala suthi vizhundhen,ER_NOW
+en wife labour pain vanthu bleeding,ER_NOW
+eye la blood varuthu,ER_NOW
+kaichal 4 naal aachu romba high fever,CLINIC_24H
+vayitru vali vanthu vomiting 3 naal aachu,CLINIC_24H
+thala vali continuous a irukku moonu naal,CLINIC_24H
+kaal veengi valikuthu nadaka mudiyala,CLINIC_24H
+en kuzhandhai ku fever vanthu sari varala,CLINIC_24H
+loose motion 5-6 times a day,CLINIC_24H
+throat vali vanthu swallowing kashtam,CLINIC_24H
+eye infection vanthu red a irukku,CLINIC_24H
+joint pain romba adhigam moonu naal aachu,CLINIC_24H
+vomiting vanthu sari varala,CLINIC_24H
+en wife ku pregnancy la swelling vanthuchu,CLINIC_24H
+body full a rashes vanthuchu itching,CLINIC_24H
+fever with body pain 2 days,CLINIC_24H
+en paiyan ku ear pain romba,CLINIC_24H
+stomach upset vanthu diarrhoea,CLINIC_24H
+tooth vali romba adhigama irukku,CLINIC_24H
+en amma ku sugar high a irukku,CLINIC_24H
+hand fracture maari valikuthu,CLINIC_24H
+skin infection vanthu pus varuthu,CLINIC_24H
+en baby ku cold vanthu cough,CLINIC_24H
+thala vali vanthu vision blur aaguthu,CLINIC_24H
+vayitru poramal irukku 2 naal,CLINIC_24H
+en ponnu ku fever with rash,CLINIC_24H
+leg swelling vanthu walking kashtam,CLINIC_24H
+mild chest discomfort but breathing ok,HOME_CARE
+konjam thala vali irukku,HOME_CARE
+mild fever vanthu body pain,HOME_CARE
+throat konjam valikuthu cold maari,HOME_CARE
+normal cough irukku 2 days,HOME_CARE
+back pain konjam irukku,HOME_CARE
+vayitru konjam suthalam,HOME_CARE
+enakku mild headache,HOME_CARE
+body konjam tired a irukku,HOME_CARE
+en baby ku slight cold,HOME_CARE
+kaichal 100 degree mattum,HOME_CARE
+minor cut irukku,HOME_CARE
+mosquito bite itching,HOME_CARE
+konjam vomiting vanthuchu one time,HOME_CARE
+eye konjam red a irukku,HOME_CARE
+mild joint pain,HOME_CARE
+en amma ku normal body pain,HOME_CARE
+thala suthuthu slight a,HOME_CARE
+loose motion once or twice,HOME_CARE
+normal fever 2 days,HOME_CARE
+cough with little cold,HOME_CARE
+en kuzhandhai ku mild fever,HOME_CARE
+stomach discomfort,HOME_CARE
+enakku 5 month pregnant enna sapda vendum,CALL_ASHA
+en baby ku vaccination eppadi,CALL_ASHA
+pregnancy la enna avoid panna vendum,CALL_ASHA
+newborn care eppadi panna vendum,CALL_ASHA
+en medicine eppadi eduthukarathu,CALL_ASHA
+ASHA sister en baby weight eppadi,CALL_ASHA
+pregnant lady ku diet eppadi,CALL_ASHA
+vaccination doubt irukku,CALL_ASHA
+en ponnu ku nutrition eppadi kudukarathu,CALL_ASHA
+follow up checkup eppadi,CALL_ASHA
+en husband ku BP medicine eppadi,CALL_ASHA
+breast feeding tips venum,CALL_ASHA
+en baby sleeping problem,CALL_ASHA
+pregnancy la back pain eppadi handle,CALL_ASHA
+child fever home remedy,CALL_ASHA
+enakku family planning advice,CALL_ASHA
+vitamin tablet eppadi edukkum,CALL_ASHA
+en amma ku elderly care,CALL_ASHA
+en kuzhandhai ku diarrhea eppadi paathukarathu,CALL_ASHA
+normal pregnancy symptoms,CALL_ASHA
+en baby ku cold home care,CALL_ASHA
+moochu kashtama irukku romba severe,ER_NOW
+en wife sudden a bleeding vanthuchu pregnancy la,ER_NOW
+high fever la convulsion vanthuchu,ER_NOW
+romba vomiting dehydration,ER_NOW
+snake bite aachu full body pain,ER_NOW
+chest pain with left hand pain,ER_NOW
+en paiyan unconscious aana maari,ER_NOW
+severe stomach pain pregnancy,ER_NOW
+breathing difficulty night la,ER_NOW
+heavy raththam varuthu,ER_NOW
+kaichal 5 naal aachu sari varala,CLINIC_24H
+persistent cough with fever,CLINIC_24H
+eye la infection vanthu pus,CLINIC_24H
+joint pain romba vanthu nadaka mudiyala,CLINIC_24H
+vayitru vali vanthu 4 times vomiting,CLINIC_24H
+en baby ku high fever,CLINIC_24H
+swelling in leg with pain,CLINIC_24H
+throat infection vanthu fever,CLINIC_24H
+diarrhea 3 days aachu,CLINIC_24H
+en amma ku chest discomfort,CLINIC_24H
+mild thala vali mattum irukku,HOME_CARE
+konjam cold vanthuchu,HOME_CARE
+body pain normal,HOME_CARE
+slight fever 99,HOME_CARE
+minor headache,HOME_CARE
+en baby ku slight cough,HOME_CARE
+normal loose motion once,HOME_CARE
+enakku pregnancy doubt venum,CALL_ASHA
+vaccination schedule eppadi,CALL_ASHA
+newborn ku bath eppadi,CALL_ASHA
+en medicine side effect,CALL_ASHA
+pregnancy la iron tablet,CALL_ASHA
+en kuzhandhai growth eppadi,CALL_ASHA
+thala vali romba severe moochu kashtam,ER_NOW
+en husband stroke maari vizhundhaaru,ER_NOW
+pregnancy la severe pain,ER_NOW
+romba dehydration baby ku,ER_NOW
+paampu kadichu kaal black,ER_NOW
+fever 4 naal vomiting,CLINIC_24H
+eye red a irukku pus varuthu,CLINIC_24H
+joint vali nadaka mudiyala,CLINIC_24H
+konjam thala vali irukku,HOME_CARE
+mild cold cough,HOME_CARE
+en pregnancy ku advice venum,CALL_ASHA
+baby care eppadi,CALL_ASHA
+en baby ku fever home tips,CALL_ASHA
+moochu vidave kashtama irukku sudden,ER_NOW
+severe bleeding wound la,ER_NOW
+unconscious aana maari irukken,ER_NOW
+chest pain romba,ER_NOW
+kaichal moonu naal aachu vomiting,CLINIC_24H
+vayitru vali continuous,CLINIC_24H
+thala vali with vomiting,CLINIC_24H
+normal body pain,HOME_CARE
+slight headache,HOME_CARE
+enakku nutrition advice,CALL_ASHA
+vaccination eppadi important,CALL_ASHA
+pregnant lady ku exercise,CALL_ASHA
+enakku nenju vali romba adhigama iruku moochu kooda kashtam,ER_NOW
+appa 58 vayasu left kai numb aagi pesave mudiyala,ER_NOW
+amma 63 vayasu sudden face oru pakkam saayiduchu,ER_NOW
+en ponnu mayakkam pottu ezhundhirukala innaiku morning la,ER_NOW
+snake kadichiruku kaal veengi thalai suthudhu,ER_NOW
+paambu kadi apram vomit vandhu kan moodudhu,ER_NOW
+karpam 8 month ratham varudhu stomach tight aagudhu,ER_NOW
+pregnant wife ku baby movement illa rendu naala,ER_NOW
+delivery date near water madhiri oothudhu pain iruku,ER_NOW
+thatha 76 vayasu moochu vidave mudiyama irukaru,ER_NOW
+kulandhai 1 vayasu fever oda fits vandhuduchu,ER_NOW
+en paiyan 6 vayasu thalai adi apram vomiting stop agala,ER_NOW
+vayitrula romba vali black motion kooda varudhu,ER_NOW
+ratham romba pochu kai cut aayiduchu niruthala,ER_NOW
+sugar patient kaal wound la pus smell fever high,ER_NOW
+enakku pesticide smell apram vomit mayakkam varudhu,ER_NOW
+amma ku severe asthma madhiri wheezing moochu pidikkala,ER_NOW
+baby lips blue aagudhu paal kudikka mudiyala,ER_NOW
+kaichal oda neck stiff aagi light patha valikuthu,ER_NOW
+mama 49 vayasu chest tight sweat adhigama varudhu,ER_NOW
+electric shock adichu kai karuppa aagi mayakkam,ER_NOW
+motor accident la kaal bend aagi blood varudhu,ER_NOW
+"enakku severe loose motion water madhiri, urine vara maari illa",ER_NOW
+paati 84 vayasu confusion ah pesara fever romba high,ER_NOW
+"karpam 7 month thala vali romba, kannu blur aagudhu",ER_NOW
+pregnancy la kaal kai romba veengi headache unbearable,ER_NOW
+newborn ku breathing fast chest ulle pogudhu,ER_NOW
+kulandhai swallowed coin pola iruku cough panraan,ER_NOW
+thonda la meen mullu stuck aagi moochu kashtam,ER_NOW
+en husband ku sudden severe stomach pain sweating,ER_NOW
+one side leg hand weakness vandhuduchu nadakka mudiyala,ER_NOW
+kaal la scorpion bite apram whole body numb,ER_NOW
+vomit la ratham varudhu body weak ah iruku,ER_NOW
+road accident apram ear la blood varudhu,ER_NOW
+child 3 vayasu bleach kudichiruka pola vaai smell,ER_NOW
+enakku breath romba fast ah iruku chest pain kooda,ER_NOW
+karpam 9 month fits madhiri body jerk vandhuduchu,ER_NOW
+old man 91 vayasu fall aagi hip pain ezhundhika mudiyala,ER_NOW
+enaku moonu naala kaichal iruku tablet potta kuraila,CLINIC_24H
+rendu naala vomiting varudhu saapadu ullaye irukkala,CLINIC_24H
+vayitru poku nalaiku la irundhu 7 time pochu,CLINIC_24H
+kannu sivandhu pus madhiri varudhu morning la,CLINIC_24H
+kaal la small wound irundhadhu ippo veengi valikuthu,CLINIC_24H
+thonda vali fever kooda rendu naal ah iruku,CLINIC_24H
+ear la pain and yellow water varudhu,CLINIC_24H
+paiyan 9 vayasu fever four days ah pogala,CLINIC_24H
+amma 52 vayasu knee swelling romba valikuthu nadakka kashtam,CLINIC_24H
+skin la red spots spread aagudhu itching adhigam,CLINIC_24H
+urine pogumbodhu burning moonu naal ah iruku,CLINIC_24H
+cough rendu vaaram ah iruku night la adhigam,CLINIC_24H
+mooku la thick yellow cold fever kooda iruku,CLINIC_24H
+vayiru vali loose motion rendu naala continue,CLINIC_24H
+tooth pain nalaiku la irundhu cheek swell aayiduchu,CLINIC_24H
+daughter 14 vayasu periods romba pain and fever,CLINIC_24H
+paati 68 vayasu leg ulcer marala pus varudhu,CLINIC_24H
+headache daily evening la varudhu one week ah,CLINIC_24H
+vomiting with fever innaiku 5 times aachu,CLINIC_24H
+baby 11 months kaichal two days feeding kammi,CLINIC_24H
+hand la boil vandhu red ah veengi iruku,CLINIC_24H
+kudal la worms pola motion la theriyudhu,CLINIC_24H
+back pain kaichal kooda iruku urine smell adhigam,CLINIC_24H
+eye la pain light patha kashtam watering,CLINIC_24H
+insect bite spot perusa veengi heat iruku,CLINIC_24H
+kaychal 102 nu thermometer kaatuthu two days,CLINIC_24H
+food sapta udane vomiting and stomach upset repeat,CLINIC_24H
+throat la white patch iruku swallow panna pain,CLINIC_24H
+finger nail pakkam pus katti romba valikuthu,CLINIC_24H
+grandpa 73 vayasu dizziness daily varudhu BP iruku,CLINIC_24H
+child 5 vayasu loose motion with fever,CLINIC_24H
+woman 33 vayasu breast la painful lump iruku,CLINIC_24H
+mild chest discomfort rendu naal ah iruku cough kooda,CLINIC_24H
+kaal ankle twist aagi swelling kuraila,CLINIC_24H
+face la pimple maari boil spread agudhu,CLINIC_24H
+rendu vaaram weight kammi appetite illa,CLINIC_24H
+constipation one week ah iruku stomach bloating,CLINIC_24H
+new medicine potta rash vandhuruku itching romba,CLINIC_24H
+enaku konjam cold iruku sneeze varudhu fever illa,HOME_CARE
+mild thala vali innaiku afternoon la irundhu,HOME_CARE
+body pain iruku yesterday work adhigama panninen,HOME_CARE
+light cough night la mattum varudhu moochu ok,HOME_CARE
+kaichaal 99 maari iruku rest edutha seri,HOME_CARE
+mooku running iruku but saapadu normal,HOME_CARE
+small stomach upset one time loose motion,HOME_CARE
+thonda scratchy ah iruku hot water kudikalaama,HOME_CARE
+paiyan 8 vayasu mild cold play panraan normal,HOME_CARE
+amma 47 vayasu kai vali work apram vandhudhu,HOME_CARE
+minor cut finger la iruku blood stop aayiduchu,HOME_CARE
+mosquito bite itching iruku swelling illa,HOME_CARE
+light eye watering dust pona apram vandhudhu,HOME_CARE
+one time vomit panninen ippo better ah iruku,HOME_CARE
+mild back pain sitting nala vandhirukum,HOME_CARE
+nethi la small headache sleep kammi nala,HOME_CARE
+dry cough rendu naal mild ah iruku fever illa,HOME_CARE
+leg pain field work apram normal ah iruku,HOME_CARE
+vayiru light gas madhiri iruku severe illa,HOME_CARE
+baby 4 vayasu slight running nose fever illa,HOME_CARE
+paati 79 vayasu konjam body pain fever illa,HOME_CARE
+small mouth ulcer iruku saapida little pain,HOME_CARE
+sun la pona apram thalai suthudhu ippo ok,HOME_CARE
+mild joint pain mazhai nala irukkum pola,HOME_CARE
+"one day sneezing and cold, breathing normal",HOME_CARE
+kaal la small scratch iruku clean panniten,HOME_CARE
+light fever feeling but thermometer normal,HOME_CARE
+ear la konjam itching iruku pain illa,HOME_CARE
+stomach la chinna cramps periods start agudhu,HOME_CARE
+mild acidity sapadu apram burning iruku,HOME_CARE
+neck pain pillow maari irundhadhu nala,HOME_CARE
+child 12 vayasu cough mild school pogalaama,HOME_CARE
+kannu tired ah iruku mobile romba paathen,HOME_CARE
+cold ku home remedy podalama fever illa,HOME_CARE
+light knee pain steps erangumbodhu mattum,HOME_CARE
+mild skin itching new soap use panninen,HOME_CARE
+thoda sa headache and tiredness only,HOME_CARE
+"naan karpam 3 month, iron tablet eppo sapdanum",CALL_ASHA
+baby ku next vaccine date marandhuten sollunga,CALL_ASHA
+en kulandhai 10 months weight kammi pola iruku,CALL_ASHA
+pregnancy checkup ku PHC la enna documents venum,CALL_ASHA
+TT injection second dose eppo podanum akka,CALL_ASHA
+newborn ku bath eppo start pannalam,CALL_ASHA
+paal kudukkara amma ku enna food nalla irukum,CALL_ASHA
+calcium tablet sapta vomiting feeling varudhu enna pannalam,CALL_ASHA
+en baby 45 days vaccine miss aayiduchu,CALL_ASHA
+pregnant wife ku scan date book panna help venum,CALL_ASHA
+6 month baby ku kanji start pannalama,CALL_ASHA
+family planning camp enga nadakudhu theriyuma,CALL_ASHA
+BP tablet morning ah night ah sapdanum doubt,CALL_ASHA
+sugar medicine sapta food skip panna seriyaa,CALL_ASHA
+ORS packet epdi mix pannanum sollunga,CALL_ASHA
+anganwadi la nutrition powder kidaikuma ketkanum,CALL_ASHA
+karpam 5 month baby movement eppo feel aagum,CALL_ASHA
+delivery bag la enna eduthu poganum,CALL_ASHA
+child 2 vayasu deworming tablet eppo kudukanum,CALL_ASHA
+paati 66 vayasu BP check camp iruka,CALL_ASHA
+newborn birth certificate apply panna yaar kitte poganum,CALL_ASHA
+breastfeeding la baby latch sariyaa iruka doubt,CALL_ASHA
+pregnancy la travel pannalama bus la,CALL_ASHA
+mamiyar ku old prescription tablet continue pannalama,CALL_ASHA
+vaccine potta apram mild fever normal ah,CALL_ASHA
+en son 7 vayasu school health card lost,CALL_ASHA
+girl 15 vayasu periods hygiene pads pathi kekkanum,CALL_ASHA
+karpam la government scheme money eppo varum,CALL_ASHA
+baby ku vitamin drops daily kudukanuma,CALL_ASHA
+PHC doctor varra naal enna akka,CALL_ASHA
+mother 39 vayasu delivery apram checkup miss aachu,CALL_ASHA
+anganwadi weight check day eppo,CALL_ASHA
+pregnancy la folic acid tablet mudinjiduchu refill enga,CALL_ASHA
+newborn umbilical cord clean panna epdi,CALL_ASHA
+child vaccine card la date puriyala help pannunga,CALL_ASHA
+amma 55 vayasu BP tablet name confuse aayiduchu,CALL_ASHA
+baby ku exclusive breastfeeding evlo months,CALL_ASHA

@@ -1,0 +1,26 @@
+[
+  {
+    "rule_id": "RED_FLAG_01",
+    "target_tier": "ER_NOW",
+    "trigger_symptoms": ["CHEST_PAIN", "BREATHING_DIFFICULTY", "DIZZINESS"],
+    "allowed_severities": ["HIGH", "MEDIUM", "UNKNOWN"]
+  },
+  {
+    "rule_id": "URGENT_01",
+    "target_tier": "CLINIC_24H",
+    "trigger_symptoms": ["FEVER", "VOMITING", "DIARRHOEA", "STOMACH_PAIN", "NAUSEA"],
+    "allowed_severities": ["HIGH"]
+  },
+  {
+    "rule_id": "URGENT_02",
+    "target_tier": "CLINIC_24H",
+    "trigger_symptoms": ["FEVER", "COUGH"],
+    "allowed_severities": ["MEDIUM", "LOW"]
+  },
+  {
+    "rule_id": "MILD_01",
+    "target_tier": "HOME_CARE",
+    "trigger_symptoms": ["COLD", "BODY_PAIN", "HEAD_PAIN", "SORE_THROAT", "FATIGUE"],
+    "allowed_severities": ["LOW", "MEDIUM", "UNKNOWN"]
+  }
+]
